@@ -1,0 +1,107 @@
+<svg width="900" height="330" viewBox="0 0 900 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="60%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#09101f" />
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 70) rotate(35) scale(360 220)">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cardGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(736 165) scale(160 150)">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="616" y1="44" x2="856" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111c33" />
+      <stop offset="100%" stop-color="#0c1426" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="1" y="1" width="898" height="328" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="328" rx="16" fill="url(#blueGlow)" />
+  <rect x="1" y="1" width="898" height="328" rx="16" fill="url(#cardGlow)" />
+
+  
+  <rect x="44" y="1" width="140" height="2.5" rx="1.25" fill="url(#accentText)" />
+
+  
+  <circle cx="50" cy="46" r="4" fill="#3b82f6" />
+  <circle cx="50" cy="46" r="7.5" fill="#3b82f6" fill-opacity="0.2" />
+  <text x="64" y="50" fill="#60a5fa" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="12" letter-spacing="0.3">Available for collaborations &amp; direct contact</text>
+
+  
+  <text x="44" y="102" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">
+    Hi, I'm <tspan fill="url(#accentText)">Abrorbek</tspan>
+  </text>
+  <text x="44" y="146" fill="url(#accentText)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">
+    Ollaberganov
+  </text>
+
+  
+  <text x="44" y="180" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+    Software Developer &amp; Full-Stack Engineer
+  </text>
+
+  
+  <text x="44" y="210" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+    Building fast, responsive web applications and reliable backend services.
+  </text>
+  <text x="44" y="230" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+    Turning complex ideas into clean, functional, user-friendly digital experiences.
+  </text>
+
+  
+  <g font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="11.5" font-weight="500">
+    <rect x="44" y="260" width="112" height="28" rx="8" fill="#111c33" stroke="#1e3a5f" stroke-width="1" />
+    <text x="100" y="278" fill="#93c5fd" text-anchor="middle">React &amp; Next.js</text>
+
+    <rect x="164" y="260" width="90" height="28" rx="8" fill="#111c33" stroke="#1e3a5f" stroke-width="1" />
+    <text x="209" y="278" fill="#93c5fd" text-anchor="middle">TypeScript</text>
+
+    <rect x="262" y="260" width="100" height="28" rx="8" fill="#111c33" stroke="#1e3a5f" stroke-width="1" />
+    <text x="312" y="278" fill="#93c5fd" text-anchor="middle">Tailwind CSS</text>
+
+    <rect x="370" y="260" width="72" height="28" rx="8" fill="#111c33" stroke="#1e3a5f" stroke-width="1" />
+    <text x="406" y="278" fill="#93c5fd" text-anchor="middle">Node.js</text>
+
+    <rect x="450" y="260" width="66" height="28" rx="8" fill="#111c33" stroke="#1e3a5f" stroke-width="1" />
+    <text x="483" y="278" fill="#93c5fd" text-anchor="middle">Python</text>
+
+    <rect x="524" y="260" width="70" height="28" rx="8" fill="#111c33" stroke="#1e3a5f" stroke-width="1" />
+    <text x="559" y="278" fill="#93c5fd" text-anchor="middle">REST API</text>
+  </g>
+
+  
+  <rect x="622" y="44" width="234" height="242" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  
+  <rect x="688" y="64" width="102" height="24" rx="6" fill="#070b14" stroke="#1e293b" stroke-width="1" />
+  <text x="739" y="80" fill="#60a5fa" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="11" text-anchor="middle">$ whoami_</text>
+
+  
+  <text x="739" y="146" fill="#3b82f6" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="38" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+
+  
+  <text x="739" y="182" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" text-anchor="middle">
+    Abrorbek Ollaberganov
+  </text>
+  <text x="739" y="203" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle">
+    Software Developer &amp;
+  </text>
+  <text x="739" y="219" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle">
+    Full-Stack Engineer
+  </text>
+
+  
+  <line x1="654" y1="238" x2="824" y2="238" stroke="#1e293b" stroke-width="1" />
+
+  
+  <text x="739" y="262" fill="#60a5fa" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="11" text-anchor="middle">Uzbekistan · @karolbek</text>
+</svg>
